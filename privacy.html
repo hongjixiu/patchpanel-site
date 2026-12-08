@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 配线架 PatchPanel</title>
+<style>
+  body { max-width: 760px; margin: 40px auto; padding: 0 20px; font: 16px/1.7 -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; color: #1c1c1e; }
+  h1 { font-size: 26px; } h2 { font-size: 19px; margin-top: 32px; }
+  .muted { color: #6e6e73; font-size: 14px; }
+  code { background: #f2f2f7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>配线架 PatchPanel 隐私政策</h1>
+<p class="muted">生效日期：2026 年 12 月 8 日 · 版本 1.0</p>
+
+<p>配线架 PatchPanel（以下简称「本 App」）是一个<strong>插件化桌面工具平台</strong>：默认不含任何功能，能力全部来自您自行安装或开发的功能插件。本政策说明本 App 如何处理您的数据。</p>
+
+<h2>一句话概括</h2>
+<p><strong>本 App 没有后端服务器，不收集、不上传、不分析您的任何个人信息或文件内容。</strong>您的配置与会员名额存储在您自己的 Apple 账户之下（iCloud 云盘），或本机应用沙箱内。本 App 不内置账号系统、不采集设备标识、不投放广告、不接入第三方统计。</p>
+
+<h2>1. 我们收集哪些数据</h2>
+<p><strong>不收集任何个人数据。</strong>本 App 没有账号注册/登录（会员与同步直接走您系统的 Apple 账户），没有埋点，没有服务器。我们无法看到您的姓名、邮箱、文件、配置内容或使用行为。</p>
+
+<h2>2. 数据存放在哪里</h2>
+<ul>
+  <li><strong>插件配置</strong>：每个插件一份 JSON 配置。当您登录 iCloud 时，存放于您的 iCloud 容器 <code>iCloud.net.entools.PatchPanel/configs/</code>，通过 Apple 的 iCloud 云盘在您的设备间自动同步；未登录 iCloud 时，仅存于本机应用沙箱。首次登录 iCloud 会把本机已有一份保守迁移进云端，本地原件保留不删除。</li>
+  <li><strong>付费插件名额账本</strong>：<code>slots.json</code>，记录您已使用的免费名额（最多 3 个插件，首次写入锁定、永久有效）。存放位置与配置相同（iCloud 容器 <code>licensing/</code> 或本机沙箱），<strong>跟随您的 Apple 账户跨设备</strong>，换设备不重复占用。</li>
+  <li><strong>本机局部数据</strong>：操作审计日志、您授权的文件夹书签、已安装插件清单，仅保存在本机应用沙箱，<strong>不上传、不同步</strong>。</li>
+</ul>
+
+<h2>3. 文件访问权限</h2>
+<p>本 App 遵循 macOS 沙箱。它<strong>只能读写您通过系统文件面板明确授权的目录</strong>，用于插件执行文件操作（如批量重命名、创建文件夹）。本 App 不申请全盘访问，不在后台扫描您的文件，也不会把文件内容发送到任何地方。授权可随时在系统设置中撤销。</p>
+
+<h2>4. 插件的边界</h2>
+<p>插件是纯 Web 资源包（HTML / CSS / JavaScript），运行于受限的 WebView 中，通过一个受限的本地桥接调用文件能力与会员权益查询。插件<strong>没有联网能力</strong>（网络 API 被禁用、导航域名白名单限制），也无法读取您的 iCloud 容器或本 App 内部数据。插件能看到的文件，仅限您授权的目录。</p>
+
+<h2>5. 购买与会员</h2>
+<p>订阅与终身买断由 Apple 的 App Store 处理。本 App 通过 StoreKit 2 在<strong>本地</strong>验证交易凭证与有效权益，不把凭证发送到我们的服务器（我们没有服务器）。购买记录、订阅状态由 Apple 管理，可在系统「设置 → Apple 账户 → 订阅」中查看与取消。价格与账单信息由 Apple 处理，我们无法接触您的支付方式。</p>
+
+<h2>6. iCloud 同步的说明</h2>
+<p>本 App 使用 iCloud 云盘仅用于在上述容器目录中存储<strong>配置 JSON 与名额账本</strong>，目的是让您的设置在多台设备间一致。这些数据存放在<strong>您自己的</strong>iCloud 账户中，受 Apple 的 iCloud 条款与隐私政策保护。本 App 与开发者均无法访问您 iCloud 账户中的这些文件。若您不登录 iCloud，本 App 完全在本机工作。</p>
+
+<h2>7. 儿童隐私</h2>
+<p>本 App 是面向网络工程师与 IT 从业者的工具，不面向 13 岁以下儿童，也不会有意收集儿童数据。</p>
+
+<h2>8. 政策更新</h2>
+<p>本政策可能随功能演进而更新。更新后的版本会发布在本页面，并在 App 内条款入口可见。重大变更会在版本说明中提示。</p>
+
+<h2>9. 联系我们</h2>
+<p>对本隐私政策有任何疑问，请通过 App Store 产品页提供的开发者支持渠道联系我们。</p>
+
+<p class="muted">© 2026 配线架 PatchPanel. 保留所有权利。</p>
+</body>
+</html>
